@@ -1,0 +1,13 @@
+﻿category_id,name,slug,parent_id
+1,Technology,technology,
+2,Decoration,decoration,
+3,Utility,utility,
+4,Performance,performance,
+5,World generation,world-generation,
+6,Storage,storage,
+7,Food,food,
+8,Exploration,exploration,
+9,Weapons,weapons,
+10,Library,library,
+11,Create addons,create-addons,1
+12,Maps,maps,3
