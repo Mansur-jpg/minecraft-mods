@@ -1,0 +1,51 @@
+﻿mod_id,title,source_type,source_url,license,game_version
+1,Create,Modrinth,https://modrinth.com/mod/create,LicenseRef-Create-Mod-License,1.21.1
+2,Create: Aeronautics,Modrinth,https://modrinth.com/mod/create-aeronautics,LicenseRef-Simulated-Project-License,1.21.1
+3,Create: Big Cannons,Modrinth,https://modrinth.com/mod/create-big-cannons,LicenseRef-Create-Big-Cannons-License,1.21.1
+4,Create: Crafts & Additions,Modrinth,https://modrinth.com/mod/createaddition,MIT,1.21.1
+5,Create Deco,Modrinth,https://modrinth.com/mod/create-deco,MIT,1.21.1
+6,Create: Slice & Dice,Modrinth,https://modrinth.com/mod/slice-and-dice,LicenseRef-Custom,1.21.1
+7,Create: Central Kitchen,Modrinth,https://modrinth.com/mod/create-central-kitchen,LGPL-3.0-or-later,1.21.1
+8,Create: Copycats+,Modrinth,https://modrinth.com/mod/copycats,LicenseRef-All-Rights-Reserved,1.21.1
+9,Create: Dragons Plus,Modrinth,https://modrinth.com/mod/create-dragons-plus,LGPL-3.0-or-later,1.20.1
+10,Create: Interiors,Modrinth,https://modrinth.com/mod/interiors,GPL-3.0-or-later,1.21.1
+11,Create: Loconautics,Modrinth,https://modrinth.com/mod/loconautics,MIT,1.21.1
+12,Create: New Age,Modrinth,https://modrinth.com/mod/create-new-age,BSD-3-Clause,1.21.1
+13,Inventory Profiles Next,Modrinth,https://modrinth.com/mod/inventory-profiles-next,AGPL-3.0-or-later,26.4
+14,Iris,Modrinth,https://modrinth.com/mod/iris,,26.4
+15,Kotlin for Forge,Modrinth,https://modrinth.com/mod/kotlin-for-forge,LGPL-2.1-only,1.20.6
+16,Lithostitched,Modrinth,https://modrinth.com/mod/lithostitched,MIT,26.4
+17,Sable,Modrinth,https://modrinth.com/mod/sable,LicenseRef-PolyForm-Shield-License-1.0.0,1.21.1
+18,Sodium,Modrinth,https://modrinth.com/mod/sodium,LicenseRef-Polyform-Shield-1.0.0,26.4
+19,Sable: Collision Damage,Modrinth,https://modrinth.com/mod/sable-create-aeronautics-collision-damage,,1.21.1
+20,Veil,Modrinth,https://modrinth.com/mod/veil,LGPL-3.0-only,1.21.1
+21,Xaero's Minimap,Modrinth,https://modrinth.com/mod/xaeros-minimap,LicenseRef-All-Rights-Reserved,26.4.1
+22,Xaero's World Map,Modrinth,https://modrinth.com/mod/xaeros-world-map,LicenseRef-All-Rights-Reserved,26.4.1
+23,Just Enough Items (JEI),Modrinth,https://modrinth.com/mod/jei,MIT,26.4
+24,AppleSkin,Modrinth,https://modrinth.com/mod/appleskin,Unlicense,26.4.1
+25,Mouse Tweaks,Modrinth,https://modrinth.com/mod/mouse-tweaks,BSD-3-Clause,26.4
+26,Controlling,Modrinth,https://modrinth.com/mod/controlling,MIT,26.4.1
+27,Clumps,Modrinth,https://modrinth.com/mod/clumps,MIT,26.4.1
+28,Waystones,Modrinth,https://modrinth.com/mod/waystones,LicenseRef-All-Rights-Reserved,26.4
+29,Nature's Compass,Modrinth,https://modrinth.com/mod/natures-compass,CC-BY-NC-SA-4.0,26.3
+30,Quark,Modrinth,https://modrinth.com/mod/quark,CC-BY-NC-SA-3.0,1.21.1
+31,Storage Drawers,Modrinth,https://modrinth.com/mod/storagedrawers,MIT,26.3
+32,Iron Chests,Modrinth,https://modrinth.com/mod/iron-chests,GPL-3.0-only,26.2
+33,Biomes O' Plenty,Modrinth,https://modrinth.com/mod/biomes-o-plenty,LicenseRef-All-Rights-Reserved,1.21.1
+34,Applied Energistics 2,Modrinth,https://modrinth.com/mod/ae2,LicenseRef-Multiple,26.1.2
+35,Tinkers' Construct,Modrinth,https://modrinth.com/mod/tinkers-construct,MIT,1.20.1
+36,The Twilight Forest,CurseForge,https://www.curseforge.com/minecraft/mc-mods/the-twilight-forest/files/7371728,,1.21.1
+37,Immersive Engineering,Modrinth,https://modrinth.com/mod/immersiveengineering,LicenseRef-Custom,1.21.1
+38,Thermal Foundation,Modrinth,https://modrinth.com/mod/thermal-foundation,LicenseRef-All-Rights-Reserved,1.20.1
+39,JourneyMap,Modrinth,https://modrinth.com/mod/journeymap,LicenseRef-All-Rights-Reserved,26.4.1
+40,Jade,Modrinth,https://modrinth.com/mod/jade,CC-BY-NC-SA-4.0,26.4.1
+41,CraftTweaker,Modrinth,https://modrinth.com/mod/crafttweaker,MIT,1.21.1
+42,Just Enough Resources (JER),Modrinth,https://modrinth.com/mod/just-enough-resources-jer,LicenseRef-Dont-Be-a-Jerk,26.4
+43,Enchantment Descriptions,Modrinth,https://modrinth.com/mod/enchantment-descriptions,LGPL-2.1-only,26.4.1
+44,Better Advancements,Modrinth,https://modrinth.com/mod/better-advancements,LicenseRef-Dont-Be-a-Jerk,26.4.1
+45,Comforts,Modrinth,https://modrinth.com/mod/comforts,LGPL-3.0-or-later,26.2
+46,Cooking for Blockheads,Modrinth,https://modrinth.com/mod/cooking-for-blockheads,LicenseRef-All-Rights-Reserved,26.4
+47,Lithium,Modrinth,https://modrinth.com/mod/lithium,LGPL-3.0-only,26.4
+48,FerriteCore,Modrinth,https://modrinth.com/mod/ferrite-core,MIT,26.1
+49,Entity Culling,Modrinth,https://modrinth.com/mod/entityculling,LicenseRef-tr7zw-Protective-License,26.4
+50,TaCZ — Timeless and Classics Zero Guns,CurseForge,https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero/files/9037989,,1.20.1

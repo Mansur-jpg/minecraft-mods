@@ -1,0 +1,51 @@
+﻿mod_id,title,slug,summary,description,license,created_at,updated_at,status
+1,Create,create,Aesthetic Technology that empowers the Player,,LicenseRef-Create-Mod-License,2025-02-01 12:00:00,,published
+2,Create: Aeronautics,create-aeronautics,Build anything from airships to planes and cars!,,LicenseRef-Simulated-Project-License,2025-03-01 12:00:00,,published
+3,Create: Big Cannons,create-big-cannons,A Minecraft mod for building large cannons with the Create mod.,,LicenseRef-Create-Big-Cannons-License,2025-04-01 12:00:00,,published
+4,Create: Crafts & Additions,create-crafts-additions,Create Crafts & Additions extends Create and acts as a bridge between electricity and kinetic energy,,MIT,2025-05-01 12:00:00,,published
+5,Create Deco,create-deco,Industrial decoration themed around the aesthetics of the Create mod.,,MIT,2025-06-01 12:00:00,,published
+6,Create: Slice & Dice,create-slice-dice,Making automation for Farmers Delight more sensible,,LicenseRef-Custom,2025-07-01 12:00:00,,published
+7,Create: Central Kitchen,create-central-kitchen,Offering more tools and methods to automate food processing of other mod in Create.,,LGPL-3.0-or-later,2025-08-01 12:00:00,,published
+8,Create: Copycats+,create-copycats,"All the copycats you've ever wanted, combined into a single mod!",,LicenseRef-All-Rights-Reserved,2025-09-01 12:00:00,,published
+9,Create: Dragons Plus,create-dragons-plus,Provide convenient features to players and dev utilities for Create addon developers.,,LGPL-3.0-or-later,2025-10-01 12:00:00,,published
+10,Create: Interiors,create-interiors,A complement to the Create mod that adds new furniture.,,GPL-3.0-or-later,2025-11-01 12:00:00,,published
+11,Create: Loconautics,create-loconautics,Create: Loconautics is a mod that makes Create trains work as Sable sub-levels!,,MIT,2025-12-01 12:00:00,,published
+12,Create: New Age,create-new-age,Create: New Age is an addon for the Create mod that adds integration with electricity.,,BSD-3-Clause,2025-01-01 12:00:00,,published
+13,Inventory Profiles Next,inventory-profiles-next,Take control over your inventory. Sort. Move matching Items. Throw all. Locked slots. Gear sets! And much more.,,AGPL-3.0-or-later,2025-02-01 12:00:00,,published
+14,Iris,iris,,,,2025-03-01 12:00:00,,published
+15,Kotlin for Forge,kotlin-for-forge,Adds a Kotlin language loader and provides some optional utilities.,,LGPL-2.1-only,2025-04-01 12:00:00,,published
+16,Lithostitched,lithostitched,Library mod with new configurability and compatibility enhancements for worldgen,,MIT,2025-05-01 12:00:00,,published
+17,Sable,sable,"A library mod for interactive moving block structures, or ""sub-levels""",,LicenseRef-PolyForm-Shield-License-1.0.0,2025-06-01 12:00:00,,published
+18,Sodium,sodium,"A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter.",,LicenseRef-Polyform-Shield-1.0.0,2025-07-01 12:00:00,,published
+19,Sable: Collision Damage,sable-collision-damage,,,,2025-08-01 12:00:00,,published
+20,Veil,veil,"Upgrade your modding potential with cutting-edge rendering and game-engine features. Built for modders, by modders.",,LGPL-3.0-only,2025-09-01 12:00:00,,published
+21,Xaero's Minimap,xaero-s-minimap,"Displays a map of the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked.",,LicenseRef-All-Rights-Reserved,2025-10-01 12:00:00,,published
+22,Xaero's World Map,xaero-s-world-map,Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap.,,LicenseRef-All-Rights-Reserved,2025-11-01 12:00:00,,published
+23,Just Enough Items (JEI),just-enough-items-jei,View Items and Recipes,,MIT,2025-12-01 12:00:00,,published
+24,AppleSkin,appleskin,Food/hunger-related HUD improvements,,Unlicense,2025-01-01 12:00:00,,published
+25,Mouse Tweaks,mouse-tweaks,Enhances inventory management by adding various functions to the mouse buttons. ,,BSD-3-Clause,2025-02-01 12:00:00,,published
+26,Controlling,controlling,Adds a search bar to the Key-Bindings menu,,MIT,2025-03-01 12:00:00,,published
+27,Clumps,clumps,Clumps XP orbs together to reduce lag,,MIT,2025-04-01 12:00:00,,published
+28,Waystones,waystones,Teleport from waystone to waystone or craft magical scrolls to warp.,,LicenseRef-All-Rights-Reserved,2025-05-01 12:00:00,,published
+29,Nature's Compass,nature-s-compass,Allows you to locate biomes anywhere in the world.,,CC-BY-NC-SA-4.0,2025-06-01 12:00:00,,published
+30,Quark,quark,A Quark is a very small thing. This mod is a collection of small things...,,CC-BY-NC-SA-3.0,2025-07-01 12:00:00,,published
+31,Storage Drawers,storage-drawers,Interactive bulk storage solution,,MIT,2025-08-01 12:00:00,,published
+32,Iron Chests,iron-chests,Iron Chests mod has chests for the various metals in vanilla minecraft with varying sizes!,,GPL-3.0-only,2025-09-01 12:00:00,,published
+33,Biomes O' Plenty,biomes-o-plenty,"Adds 50+ unique biomes to enhance your world, with new trees, flowers, and more!",,LicenseRef-All-Rights-Reserved,2025-10-01 12:00:00,,published
+34,Applied Energistics 2,applied-energistics-2,AE2: A popular automation and storage mod,,LicenseRef-Multiple,2025-11-01 12:00:00,,published
+35,Tinkers' Construct,tinkers-construct,"Tinker a little, modify all the tools, build a smeltery, then tinker a little more. The classic modular tool mod.",,MIT,2025-12-01 12:00:00,,published
+36,The Twilight Forest,the-twilight-forest,,,,2025-01-01 12:00:00,,published
+37,Immersive Engineering,immersive-engineering,"Retrofuturism, industry and multiblocks!",,LicenseRef-Custom,2025-02-01 12:00:00,,published
+38,Thermal Foundation,thermal-foundation,The Foundation of a Thermally-enhanced world!,,LicenseRef-All-Rights-Reserved,2025-03-01 12:00:00,,published
+39,JourneyMap,journeymap,Real-time map used for mapping in-game or your browser as you explore.,,LicenseRef-All-Rights-Reserved,2025-04-01 12:00:00,,published
+40,Jade,jade,Shows information about what you are looking at. (Hwyla/Waila fork for Minecraft 1.16+),,CC-BY-NC-SA-4.0,2025-05-01 12:00:00,,published
+41,CraftTweaker,crafttweaker,"CraftTweaker allows modpacks and servers to customize the game. With CraftTweaker you can change recipes, script events, add new commands and even change item properties!",,MIT,2025-06-01 12:00:00,,published
+42,Just Enough Resources (JER),just-enough-resources-jer,"JEI integration that adds info on mobs, world gen, villagers and many more!",,LicenseRef-Dont-Be-a-Jerk,2025-07-01 12:00:00,,published
+43,Enchantment Descriptions,enchantment-descriptions,Provides a way to get enchantment descriptions from enchanted books.,,LGPL-2.1-only,2025-08-01 12:00:00,,published
+44,Better Advancements,better-advancements,Better Advancements tries to improve the UI and UX for the advancements system in minecraft 1.12+ in a modded environment,,LicenseRef-Dont-Be-a-Jerk,2025-09-01 12:00:00,,published
+45,Comforts,comforts,"Adds sleeping bags and hammocks for, respectively, portability and turning day to night, without setting new spawns. Comes in 16 different colors!",,LGPL-3.0-or-later,2025-10-01 12:00:00,,published
+46,Cooking for Blockheads,cooking-for-blockheads,Adds a multiblock kitchen that shows recipes you can make with what ingredients you have available.,,LicenseRef-All-Rights-Reserved,2025-11-01 12:00:00,,published
+47,Lithium,lithium,"No-compromises game logic optimization mod, useful for both single-player games and multi-player servers.",,LGPL-3.0-only,2025-12-01 12:00:00,,published
+48,FerriteCore,ferritecore,Memory usage optimizations,,MIT,2025-01-01 12:00:00,,published
+49,Entity Culling,entity-culling,Using async path-tracing to hide Block-/Entities that are not visible,,LicenseRef-tr7zw-Protective-License,2025-02-01 12:00:00,,published
+50,TaCZ — Timeless and Classics Zero Guns,tacz-timeless-and-classics-zero-guns,,,,2025-03-01 12:00:00,,published
